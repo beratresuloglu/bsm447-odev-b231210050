@@ -1,20 +1,22 @@
+import React from 'react';
 import { StatusBar } from 'expo-status-bar';
-import { StyleSheet, Text, View } from 'react-native';
+import { SafeAreaProvider } from 'react-native-safe-area-context';
+import { FavoritesProvider } from './src/context/FavoritesContext';
+import AppNavigator from './src/navigation/AppNavigator';
 
+/**
+ * BSM447 Mobil Uygulama Geliştirme Dönem Ödevi
+ * Öğrenci No: B231210050
+ * Konu: K19 Pokédex (PokeAPI) - Varyant: c. Çimen (Grass)
+ * Ek Kural: 10 - Sekme Rozeti (Tab Badge)
+ */
 export default function App() {
   return (
-    <View style={styles.container}>
-      <Text>Open up App.js to start working on your app!</Text>
-      <StatusBar style="auto" />
-    </View>
+    <SafeAreaProvider>
+      <FavoritesProvider>
+        <StatusBar style="light" backgroundColor="#2e7d32" />
+        <AppNavigator />
+      </FavoritesProvider>
+    </SafeAreaProvider>
   );
 }
-
-const styles = StyleSheet.create({
-  container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
-  },
-});
