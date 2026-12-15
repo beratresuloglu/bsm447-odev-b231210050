@@ -6,9 +6,9 @@ Bu proje, Sakarya Üniversitesi Bilgisayar ve Bilişim Bilimleri Fakültesi **BS
 
 ## 1. Öğrenci Bilgileri
 * **Öğrenci Numarası:** `B231210050`
-* **Ad Soyad:** *(Adınızı ve Soyadınızı Buraya Yazınız)*
-* **GitHub Depo Adı:** `bsm447-odev-b231210050`
-* **Kontrol Günü:** 24 Aralık 2026 (Numaranın son hanesi çift olduğu için)
+* **Ad Soyad:** `Berat Resuloğlu`
+* **GitHub Repo Linki:** `https://github.com/beratresuloglu/bsm447-odev-b231210050`
+
 
 ---
 
@@ -40,15 +40,14 @@ Bu proje, Sakarya Üniversitesi Bilgisayar ve Bilişim Bilimleri Fakültesi **BS
 
 | 1. Liste Ekranı (`ListScreen`) | 2. Detay Ekranı (`DetailScreen`) | 3. Kaydedilenler Ekranı (`SavedScreen`) |
 | :---: | :---: | :---: |
-| ![Liste Ekranı](./screenshots/1_liste_ekrani.png) | ![Detay Ekranı](./screenshots/2_detay_ekrani.png) | ![Kaydedilenler Ekranı](./screenshots/3_kaydedilenler_ekrani.png) |
+| ![Liste Ekranı](./screenshots/1_liste_ekrani.jpg) | ![Detay Ekranı](./screenshots/2_detay_ekrani.jpg) | ![Kaydedilenler Ekranı](./screenshots/3_kaydedilenler_ekrani.jpg) |
 
-> *Not: Uygulamayı çalıştırdıktan sonra aldığınız 3 ekran görüntüsünü `screenshots/` klasörüne ekleyebilirsiniz.*
 
 ---
 
 ## 6. Bağlantılar (APK ve Ekran Kaydı)
-* **İndirilebilir APK Bağlantısı (EAS Build):** `[APK İndirme Bağlantısını Buraya Ekleyiniz]`
-* **Ekran Kaydı Videosu (En fazla 1 dk):** `[Video Bağlantısını Buraya Ekleyiniz]`
+* **İndirilebilir APK Bağlantısı (EAS Build):** `https://expo.dev/artifacts/eas/ZkdCnvgVZZTf23iusDQ_V4KISCjHnWZHQ5ZSZTnTIAQ.apk`
+* **Ekran Kaydı Videosu (En fazla 1 dk):** `https://drive.google.com/drive/folders/1A2JRVtZy2A4YKflNfcfKLr0xtEXkVCln?usp=sharing`
 
 ---
 
